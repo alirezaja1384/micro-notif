@@ -11,6 +11,7 @@ python = "^3.11"
 aio-pika = "^9.4.0"
 python-decouple = "^3.8"
 aio-kavenegar = "^2.0.1"
+httpx = "^0.26.0"
 pydantic = "^2.5.3"
 
 
